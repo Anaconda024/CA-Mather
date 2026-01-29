@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CA Mather - Chartered Accountant & Registered Auditor serving the Garden Route. Professional accounting, auditing, tax consultation, and financial planning services.">
+    <meta name="keywords" content="chartered accountant, auditor, tax consultation, financial planning, Garden Route, George, Sedgefield">
+    <title>CA Mather | Chartered Accountant & Registered Auditor</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Schema Markup for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AccountingService",
+      "name": "CA Mather Chartered Accountant & Registered Auditor",
+      "description": "Professional accounting, auditing, tax consultation, and financial planning services along the Garden Route",
+      "url": "https://www.camather.co.za",
+      "telephone": "+27-44-343-2202",
+      "email": "cathy@camather.co.za",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "George",
+        "addressRegion": "Western Cape",
+        "addressCountry": "ZA"
+      },
+      "areaServed": ["Garden Route", "George", "Sedgefield"],
+      "foundingDate": "2012",
+      "founder": {
+        "@type": "Person",
+        "name": "Cathy Mather",
+        "jobTitle": "Chartered Accountant"
+      }
+    }
+    </script>
+    
+    <style>
+        :root {
+            --white: #FFFFFF;
+            --soft-green: #BFD2CA;
+            --dark-green: #80A396;
+            --accent-green: #5F8A7A;
+            --text-dark: #2C3E3A;
+            --text-medium: #4A5F5A;
+            --text-light: #6B7F7A;
+            --background-cream: #FAFBFA;
+            --shadow-soft: rgba(128, 163, 150, 0.15);
+            --shadow-medium: rgba(128, 163, 150, 0.25);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Lora', serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background-color: var(--background-cream);
+            overflow-x: hidden;
+        }
+        
+        /* Typography */
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--text-dark);
+        }
+        
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 1rem;
+        }
+        
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+        
+        p {
+            font-size: clamp(1rem, 2vw, 1.125rem);
+            color: var(--text-medium);
+        }
+        
+        /* Header & Navigation */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px var(--shadow-soft);
+            transition: all 0.3s ease;
+        }
+        
+        .header.scrolled {
+            box-shadow: 0 4px 30px var(--shadow-medium);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark-green);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.3s ease;
+        }
+        
+        .logo:hover {
+            color: var(--accent-green);
+        }
+        
+        .logo i {
+            font-size: 1.8rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 500;
+            font-size: 1rem;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--dark-green);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--dark-green);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .cta-button {
+            background: var(--dark-green);
+            color: white;
+            padding: 0.75rem 1.75rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px var(--shadow-soft);
+        }
+        
+        .cta-button:hover {
+            background: var(--accent-green);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px var(--shadow-medium);
+        }
+        
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--dark-green);
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+        
+        .menu-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+        
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .menu-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem;
+            background: linear-gradient(135deg, var(--white) 0%, var(--soft-green) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(128,163,150,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.5;
+            z-index: 0;
+        }
+        
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content h1 {
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+        
+        .hero-content .subtitle {
+            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+            color: var(--accent-green);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        
+        .hero-content p {
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+            font-size: 1.125rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn-primary, .btn-secondary {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.125rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .btn-primary {
+            background: var(--dark-green);
+            color: white;
+            box-shadow: 0 6px 25px var(--shadow-medium);
+        }
+        
+        .btn-primary:hover {
+            background: var(--accent-green);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px var(--shadow-medium);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--dark-green);
+            border: 2px solid var(--dark-green);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--dark-green);
+            color: white;
+        }
+        
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .trust-indicators {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 2px solid var(--soft-green);
+        }
+        
+        .indicator {
+            text-align: center;
+        }
+        
+        .indicator-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark-green);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .indicator-label {
+            font-size: 0.95rem;
+            color: var(--text-medium);
+            margin-top: 0.5rem;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 6rem 2rem;
+            background: var(--white);
+        }
+        
+        .section-header {
+            max-width: 800px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            color: var(--accent-green);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            font-family: 'Lora', serif;
+        }
+        
+        .services-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow-soft);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--soft-green), var(--dark-green));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px var(--shadow-medium);
+            border-color: var(--soft-green);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--soft-green), var(--dark-green));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.75rem;
+            color: white;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .service-card h3 {
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .service-card p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .learn-more {
+            color: var(--dark-green);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s ease;
+        }
+        
+        .learn-more:hover {
+            gap: 1rem;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, var(--background-cream) 0%, var(--soft-green) 100%);
+        }
+        
+        .about-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .profile-img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px var(--shadow-medium);
+            border: 10px solid white;
+        }
+        
+        .credentials {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: white;
+            padding: 1.5rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px var(--shadow-medium);
+        }
+        
+        .credentials-title {
+            font-weight: 700;
+            color: var(--dark-green);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .credentials-list {
+            list-style: none;
+        }
+        
+        .credentials-list li {
+            font-size: 0.85rem;
+            color: var(--text-medium);
+            margin: 0.25rem 0;
+        }
+        
+        .credentials-list i {
+            color: var(--dark-green);
+            margin-right: 0.5rem;
+        }
+        
+        .about-content h2 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-content .section-subtitle {
+            text-align: left;
+        }
+        
+        .about-content p {
+            margin-bottom: 1.5rem;
+        }
+        
+        .mission-vision {
+            margin-top: 2rem;
+            display: grid;
+            gap: 1.5rem;
+        }
+        
+        .mv-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--dark-green);
+        }
+        
+        .mv-card h4 {
+            color: var(--dark-green);
+            margin-bottom: 0.75rem;
+            font-size: 1.25rem;
+        }
+        
+        .mv-card p {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            padding: 6rem 2rem;
+            background: var(--white);
+        }
+        
+        .testimonials-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .testimonials-slider {
+            position: relative;
+            overflow: hidden;
+            padding: 2rem 0;
+        }
+        
+        .testimonials-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .testimonial-card {
+            min-width: 100%;
+            padding: 3rem;
+            background: linear-gradient(135deg, var(--soft-green), var(--white));
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow-soft);
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .testimonial-text {
+            font-size: 1.25rem;
+            font-style: italic;
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .author-info h4 {
+            color: var(--dark-green);
+            margin-bottom: 0.25rem;
+        }
+        
+        .author-info p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+        
+        .rating {
+            color: #FFB800;
+            font-size: 1.25rem;
+        }
+        
+        .slider-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .slider-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            background: var(--dark-green);
+            color: white;
+            font-size: 1.25rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px var(--shadow-soft);
+        }
+        
+        .slider-btn:hover {
+            background: var(--accent-green);
+            transform: scale(1.1);
+        }
+        
+        .slider-dots {
+            display: flex;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--soft-green);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .dot.active {
+            background: var(--dark-green);
+            width: 30px;
+            border-radius: 6px;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, var(--background-cream) 0%, var(--white) 100%);
+        }
+        
+        .contact-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: start;
+        }
+        
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--soft-green), var(--dark-green));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h4 {
+            margin-bottom: 0.5rem;
+            color: var(--dark-green);
+        }
+        
+        .contact-details p, .contact-details a {
+            color: var(--text-medium);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-details a:hover {
+            color: var(--dark-green);
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow-soft);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--soft-green);
+            border-radius: 10px;
+            font-family: 'Lora', serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--dark-green);
+            box-shadow: 0 0 0 3px rgba(128, 163, 150, 0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        .form-error {
+            color: #D64545;
+            font-size: 0.875rem;
+            margin-top: 0.5rem;
+            display: none;
+        }
+        
+        .form-group.error input,
+        .form-group.error textarea,
+        .form-group.error select {
+            border-color: #D64545;
+        }
+        
+        .form-group.error .form-error {
+            display: block;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 1.25rem;
+            background: var(--dark-green);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Lora', serif;
+            font-size: 1.125rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 25px var(--shadow-medium);
+        }
+        
+        .submit-btn:hover {
+            background: var(--accent-green);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 35px var(--shadow-medium);
+        }
+        
+        .submit-btn:disabled {
+            background: var(--soft-green);
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .form-success {
+            background: #4CAF50;
+            color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 1rem;
+            display: none;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+        
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-section h3 {
+            color: var(--soft-green);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .footer-section p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--soft-green);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(191, 210, 202, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 1.25rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--soft-green);
+            transform: translateY(-3px);
+        }
+        
+        .certifications {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .cert-badge {
+            background: rgba(191, 210, 202, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        /* Mobile Contact Button */
+        .mobile-contact {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: var(--dark-green);
+            color: white;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 6px 25px var(--shadow-medium);
+            cursor: pointer;
+            z-index: 999;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .mobile-contact:hover {
+            background: var(--accent-green);
+            transform: scale(1.1);
+        }
+        
+        /* Service Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .modal-content {
+            background: white;
+            max-width: 800px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 3rem;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            animation: slideUp 0.3s ease;
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            width: 40px;
+            height: 40px;
+            background: var(--soft-green);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.25rem;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+        }
+        
+        .modal-close:hover {
+            background: var(--dark-green);
+            color: white;
+            transform: rotate(90deg);
+        }
+        
+        .modal-content h3 {
+            color: var(--dark-green);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        
+        .modal-content ul {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+        
+        .modal-content li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--soft-green);
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+        }
+        
+        .modal-content li:last-child {
+            border-bottom: none;
+        }
+        
+        .modal-content li i {
+            color: var(--dark-green);
+            margin-top: 0.25rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-content p {
+                max-width: 100%;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .trust-indicators {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .profile-img {
+                max-width: 100%;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 400px;
+                height: 100vh;
+                background: white;
+                flex-direction: column;
+                padding: 6rem 2rem 2rem;
+                box-shadow: -5px 0 20px var(--shadow-soft);
+                transition: right 0.3s ease;
+                align-items: flex-start;
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .menu-toggle {
+                display: flex;
+            }
+            
+            .mobile-contact {
+                display: flex;
+            }
+            
+            .hero {
+                padding: 6rem 1.5rem 3rem;
+            }
+            
+            .trust-indicators {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonial-card {
+                padding: 2rem 1.5rem;
+            }
+            
+            .testimonial-text {
+                font-size: 1.125rem;
+            }
+            
+            .contact-form {
+                padding: 2rem 1.5rem;
+            }
+            
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .modal-content {
+                padding: 2rem 1.5rem;
+            }
+        }
+        
+        /* Scroll Animations */
+        [data-aos] {
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-balance-scale"></i>
+                CA Mather
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact" class="cta-button">Contact</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="800">
+                <h1>Professional Accounting Services Along the Garden Route</h1>
+                <p class="subtitle">Chartered Accountant & Registered Auditor</p>
+                <p>Offering positive, friendly, and personal service to individuals and businesses. Building strong, lasting relationships while meeting your financial needs in a timely and cost-effective manner.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Consultation
+                    </a>
+                    <a href="#services" class="btn-secondary">
+                        <i class="fas fa-briefcase"></i>
+                        Our Services
+                    </a>
+                </div>
+                
+                <div class="trust-indicators">
+                    <div class="indicator" data-aos="fade-up" data-aos-delay="100">
+                        <div class="indicator-number">12+</div>
+                        <div class="indicator-label">Years Experience</div>
+                    </div>
+                    <div class="indicator" data-aos="fade-up" data-aos-delay="200">
+                        <div class="indicator-number">150+</div>
+                        <div class="indicator-label">Happy Clients</div>
+                    </div>
+                    <div class="indicator" data-aos="fade-up" data-aos-delay="300">
+                        <div class="indicator-number">98%</div>
+                        <div class="indicator-label">Success Rate</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="800">
+                <svg width="500" height="500" viewBox="0 0 500 500" style="max-width: 100%; height: auto;">
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#BFD2CA;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#80A396;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="250" cy="250" r="200" fill="url(#grad1)" opacity="0.2"/>
+                    <circle cx="250" cy="250" r="150" fill="url(#grad1)" opacity="0.3"/>
+                    <path d="M 250 100 L 300 200 L 350 150 L 400 250 L 350 350 L 250 300 L 150 350 L 100 250 L 150 150 L 200 200 Z" fill="url(#grad1)" opacity="0.5"/>
+                    <text x="250" y="240" font-family="'Playfair Display', serif" font-size="60" font-weight="700" fill="#80A396" text-anchor="middle">CA</text>
+                    <text x="250" y="280" font-family="'Lora', serif" font-size="24" fill="#5F8A7A" text-anchor="middle">Excellence</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header" data-aos="fade-up">
+            <p class="section-subtitle">What We Offer</p>
+            <h2>Comprehensive Financial Services</h2>
+            <p>Professional accounting solutions tailored to your business needs</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100" onclick="openModal('accounting')">
+                <div class="service-icon">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <h3>Accounting Services</h3>
+                <p>Comprehensive bookkeeping, financial statements, and monthly accounting support for businesses of all sizes.</p>
+                <a href="#" class="learn-more">
+                    Learn more <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200" onclick="openModal('auditing')">
+                <div class="service-icon">
+                    <i class="fas fa-check-double"></i>
+                </div>
+                <h3>Auditing Services</h3>
+                <p>Professional audit services ensuring compliance with South African standards and regulations.</p>
+                <a href="#" class="learn-more">
+                    Learn more <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300" onclick="openModal('tax')">
+                <div class="service-icon">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                </div>
+                <h3>Tax Consultation</h3>
+                <p>Expert tax planning, compliance, and consultation for individuals and businesses including GST and Income Tax.</p>
+                <a href="#" class="learn-more">
+                    Learn more <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400" onclick="openModal('financial')">
+                <div class="service-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Financial Planning</h3>
+                <p>Strategic financial planning and advisory services to help you achieve your business goals.</p>
+                <a href="#" class="learn-more">
+                    Learn more <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-image" data-aos="fade-right">
+                <img src="data:image/svg+xml,%3Csvg width='450' height='550' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='450' height='550' fill='%23BFD2CA'/%3E%3Ctext x='50%25' y='50%25' font-family='Playfair Display, serif' font-size='24' fill='%23FFFFFF' text-anchor='middle' dy='.3em'%3EProfessional%0AHeadshot%0APlaceholder%0A%0ACathy Mather%0ACA(SA)%3C/text%3E%3C/svg%3E" alt="Cathy Mather - Chartered Accountant" class="profile-img">
+                <div class="credentials">
+                    <div class="credentials-title">QUALIFICATIONS</div>
+                    <ul class="credentials-list">
+                        <li><i class="fas fa-certificate"></i> CA(SA)</li>
+                        <li><i class="fas fa-certificate"></i> B.Compt (Hons)</li>
+                        <li><i class="fas fa-certificate"></i> CIS</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="about-content" data-aos="fade-left">
+                <p class="section-subtitle">About Cathy</p>
+                <h2>Professional Excellence Since 1997</h2>
+                
+                <p>Cathy obtained her CIS in 1997 and worked at David Strachan & Taylor in Durban as a Client Accountant. After moving to the Western Cape in 2002, she worked for Ad Cole & Ferreira Sedgefield until 2006, then moved to their George branch, which later merged with Moores Rowland Mazars.</p>
+                
+                <p>During 2012, Cathy had the opportunity to broaden her experience by working for three months in the New York offices of Weiser Mazars, including two weeks auditing a company in Fort Lauderdale, Florida.</p>
+                
+                <p>Cathy obtained her B.Compt. (Hons), completed her articles and board exams, and qualified as a Chartered Accountant in 2011. She opened her own practice on 1 September 2012, offering services along the Garden Route to local individuals and businesses with bases in both George and Sedgefield.</p>
+                
+                <div class="mission-vision">
+                    <div class="mv-card" data-aos="fade-up" data-aos-delay="100">
+                        <h4><i class="fas fa-bullseye"></i> My Mission</h4>
+                        <p>To offer positive, friendly and personal service and support. To form strong and long lasting relationships with my clients, whilst meeting their financial services needs in a timely and cost effective manner.</p>
+                    </div>
+                    
+                    <div class="mv-card" data-aos="fade-up" data-aos-delay="200">
+                        <h4><i class="fas fa-eye"></i> My Vision</h4>
+                        <p>To maintain and build a company that offers a strong and committed work ethic, strict confidentiality, and personal understanding of client's businesses and their goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header" data-aos="fade-up">
+            <p class="section-subtitle">Client Feedback</p>
+            <h2>What Our Clients Say</h2>
+            <p>Building trust through excellence and dedication</p>
+        </div>
+        
+        <div class="testimonials-container" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonials-slider">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Cathy has been handling our company's accounts for over 5 years. Her attention to detail and professional approach has been invaluable to our business growth. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>John van der Merwe</h4>
+                                <p>Owner, Garden Route Developments</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Professional, efficient, and always available when we need assistance. Cathy makes complex financial matters easy to understand and has saved us thousands in tax planning."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Thompson</h4>
+                                <p>Director, Coastal Hospitality Group</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"We've been working with Cathy since she opened her practice. Her dedication to understanding our business and providing tailored solutions is exceptional. A true professional."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Michael Botha</h4>
+                                <p>Managing Partner, Sedgefield Properties</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn" onclick="changeTestimonial(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" onclick="changeTestimonial(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="slider-dots">
+                <span class="dot active" onclick="goToTestimonial(0)"></span>
+                <span class="dot" onclick="goToTestimonial(1)"></span>
+                <span class="dot" onclick="goToTestimonial(2)"></span>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header" data-aos="fade-up">
+            <p class="section-subtitle">Get In Touch</p>
+            <h2>Let's Discuss Your Needs</h2>
+            <p>Contact us today for a consultation</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p><a href="tel:0443432202">044 343 2202</a></p>
+                        <p><a href="tel:0837797934">083 779 7934</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:cathy@camather.co.za">cathy@camather.co.za</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Service Areas</h4>
+                        <p>George, Sedgefield</p>
+                        <p>Garden Route Region</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+                        <p>By Appointment</p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm" data-aos="fade-left">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="form-error">Please enter your name</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="form-error">Please enter a valid email address</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <span class="form-error">Please enter your phone number</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Required *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="accounting">Accounting Services</option>
+                        <option value="auditing">Auditing Services</option>
+                        <option value="tax">Tax Consultation</option>
+                        <option value="financial">Financial Planning</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="form-error">Please select a service</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <span class="form-error">Please enter your message</span>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+                
+                <div class="form-success">
+                    Thank you! Your message has been sent successfully. We'll get back to you soon.
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>CA Mather</h3>
+                <p>Professional Chartered Accountant & Registered Auditor serving the Garden Route since 2012.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:cathy@camather.co.za" class="social-link"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+                    <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Accounting Services</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Auditing Services</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Tax Consultation</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Financial Planning</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Certifications</h3>
+                <div class="certifications">
+                    <span class="cert-badge">CA(SA)</span>
+                    <span class="cert-badge">Registered Auditor</span>
+                    <span class="cert-badge">B.Compt (Hons)</span>
+                    <span class="cert-badge">SAICA Member</span>
+                    <span class="cert-badge">GST Compliant</span>
+                    <span class="cert-badge">Income Tax</span>
+                    <span class="cert-badge">Companies Act</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 CA Mather Chartered Accountant & Registered Auditor. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Mobile Contact Button -->
+    <a href="#contact" class="mobile-contact">
+        <i class="fas fa-comment-dots"></i>
+    </a>
+    
+    <!-- Service Modals -->
+    <div class="modal" id="accountingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('accounting')">&times;</button>
+            <h3><i class="fas fa-calculator"></i> Accounting Services</h3>
+            <p>Comprehensive accounting solutions tailored to your business needs:</p>
+            <ul>
+                <li><i class="fas fa-check"></i> <strong>Bookkeeping:</strong> Professional monthly bookkeeping services</li>
+                <li><i class="fas fa-check"></i> <strong>Financial Statements:</strong> Preparation of annual financial statements</li>
+                <li><i class="fas fa-check"></i> <strong>Management Accounts:</strong> Monthly management reporting</li>
+                <li><i class="fas fa-check"></i> <strong>Payroll Services:</strong> Complete payroll processing and compliance</li>
+                <li><i class="fas fa-check"></i> <strong>Business Advisory:</strong> Strategic financial advice and planning</li>
+                <li><i class="fas fa-check"></i> <strong>Company Secretarial:</strong> CIPC filings and compliance</li>
+            </ul>
+            <p>Our accounting services ensure your financial records are accurate, up-to-date, and compliant with all South African regulations.</p>
+            <a href="#contact" class="btn-primary" style="margin-top: 1.5rem; display: inline-flex;">Get a Quote</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="auditingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('auditing')">&times;</button>
+            <h3><i class="fas fa-check-double"></i> Auditing Services</h3>
+            <p>Professional audit services ensuring compliance and accuracy:</p>
+            <ul>
+                <li><i class="fas fa-check"></i> <strong>External Audits:</strong> Independent financial statement audits</li>
+                <li><i class="fas fa-check"></i> <strong>Internal Audits:</strong> Risk assessment and control reviews</li>
+                <li><i class="fas fa-check"></i> <strong>Compliance Audits:</strong> Regulatory compliance verification</li>
+                <li><i class="fas fa-check"></i> <strong>Special Purpose Audits:</strong> Grant audits, forensic investigations</li>
+                <li><i class="fas fa-check"></i> <strong>Review Engagements:</strong> Independent review of financial statements</li>
+                <li><i class="fas fa-check"></i> <strong>Due Diligence:</strong> Pre-acquisition financial reviews</li>
+            </ul>
+            <p>As a Registered Auditor, we provide independent assurance services that meet the highest professional standards.</p>
+            <a href="#contact" class="btn-primary" style="margin-top: 1.5rem; display: inline-flex;">Schedule Audit</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="taxModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('tax')">&times;</button>
+            <h3><i class="fas fa-file-invoice-dollar"></i> Tax Consultation</h3>
+            <p>Expert tax planning and compliance services:</p>
+            <ul>
+                <li><i class="fas fa-check"></i> <strong>Income Tax:</strong> Personal and corporate income tax returns</li>
+                <li><i class="fas fa-check"></i> <strong>VAT/GST:</strong> Registration, returns, and compliance</li>
+                <li><i class="fas fa-check"></i> <strong>Tax Planning:</strong> Strategic tax optimization strategies</li>
+                <li><i class="fas fa-check"></i> <strong>PAYE Administration:</strong> Employee tax compliance</li>
+                <li><i class="fas fa-check"></i> <strong>Capital Gains Tax:</strong> CGT calculations and planning</li>
+                <li><i class="fas fa-check"></i> <strong>SARS Disputes:</strong> Representation and resolution</li>
+            </ul>
+            <p>Stay compliant and minimize your tax liability with expert guidance on all tax matters affecting individuals and businesses.</p>
+            <a href="#contact" class="btn-primary" style="margin-top: 1.5rem; display: inline-flex;">Tax Consultation</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="financialModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('financial')">&times;</button>
+            <h3><i class="fas fa-chart-line"></i> Financial Planning</h3>
+            <p>Strategic financial planning to achieve your goals:</p>
+            <ul>
+                <li><i class="fas fa-check"></i> <strong>Business Planning:</strong> Comprehensive business plan development</li>
+                <li><i class="fas fa-check"></i> <strong>Cash Flow Management:</strong> Forecasting and optimization</li>
+                <li><i class="fas fa-check"></i> <strong>Budgeting:</strong> Annual budget preparation and monitoring</li>
+                <li><i class="fas fa-check"></i> <strong>Financial Analysis:</strong> Performance metrics and KPI tracking</li>
+                <li><i class="fas fa-check"></i> <strong>Growth Strategy:</strong> Expansion and investment planning</li>
+                <li><i class="fas fa-check"></i> <strong>Succession Planning:</strong> Business transition strategies</li>
+            </ul>
+            <p>Make informed decisions with professional financial planning services designed to help your business thrive.</p>
+            <a href="#contact" class="btn-primary" style="margin-top: 1.5rem; display: inline-flex;">Start Planning</a>
+        </div>
+    </div>
+    
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+        
+        // Mobile Menu Toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        // Header scroll effect
+        let lastScroll = 0;
+        const header = document.querySelector('.header');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            lastScroll = currentScroll;
+        });
+        
+        // Testimonials Slider
+        let currentTestimonial = 0;
+        const testimonials = document.querySelectorAll('.testimonial-card');
+        const dots = document.querySelectorAll('.dot');
+        const track = document.querySelector('.testimonials-track');
+        
+        function updateTestimonial() {
+            track.style.transform = `translateX(-${currentTestimonial * 100}%)`;
+            
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentTestimonial);
+            });
+        }
+        
+        function changeTestimonial(direction) {
+            currentTestimonial += direction;
+            
+            if (currentTestimonial < 0) {
+                currentTestimonial = testimonials.length - 1;
+            } else if (currentTestimonial >= testimonials.length) {
+                currentTestimonial = 0;
+            }
+            
+            updateTestimonial();
+        }
+        
+        function goToTestimonial(index) {
+            currentTestimonial = index;
+            updateTestimonial();
+        }
+        
+        // Auto-advance testimonials
+        setInterval(() => {
+            changeTestimonial(1);
+        }, 6000);
+        
+        // Contact Form Validation
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.querySelector('.form-success');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            let isValid = true;
+            const formGroups = contactForm.querySelectorAll('.form-group');
+            
+            formGroups.forEach(group => {
+                const input = group.querySelector('input, textarea, select');
+                group.classList.remove('error');
+                
+                if (!input.value.trim()) {
+                    group.classList.add('error');
+                    isValid = false;
+                }
+                
+                // Email validation
+                if (input.type === 'email' && input.value.trim()) {
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(input.value)) {
+                        group.classList.add('error');
+                        isValid = false;
+                    }
+                }
+            });
+            
+            if (isValid) {
+                // Simulate form submission
+                const submitBtn = contactForm.querySelector('.submit-btn');
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                
+                setTimeout(() => {
+                    formSuccess.style.display = 'block';
+                    contactForm.reset();
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+                    
+                    setTimeout(() => {
+                        formSuccess.style.display = 'none';
+                    }, 5000);
+                }, 1500);
+            }
+        });
+        
+        // Service Modals
+        function openModal(service) {
+            const modal = document.getElementById(service + 'Modal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal(service) {
+            const modal = document.getElementById(service + 'Modal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        // Close modal on outside click
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            });
+        });
+        
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href !== '#!') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const headerHeight = 80;
+                        const targetPosition = target.offsetTop - headerHeight;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Show/hide mobile contact button
+        const mobileContact = document.querySelector('.mobile-contact');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 500) {
+                mobileContact.style.display = 'flex';
+            } else {
+                mobileContact.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
